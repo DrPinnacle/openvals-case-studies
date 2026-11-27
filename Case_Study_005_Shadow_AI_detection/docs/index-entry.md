@@ -1,0 +1,1 @@
+| **005** | **Shadow AI Identification — Discover, Explain, Validate & Govern** | Enterprise AI discovery, ontology, explainability, governance | Executed controlled synthetic telemetry experiment; not field performance | [Study 005](Shadow_AI_Case_Study_005/) |
