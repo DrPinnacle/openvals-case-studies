@@ -44,6 +44,7 @@ OpenVals research examines **what failed, how to measure it, what evidence is av
 | **002** | **PHP2Shell — Security Incident Analysis** | Cybersecurity, exploit analysis, enterprise assurance | Consult the study's own documentation for verified facts, methodology, and any OpenVals-specific tests | [Study 002](case-study-002-php2shell/README.md) |
 | **003** | **Prompt-Injection Resilience** | Prompt-injection evaluation, instruction boundaries, benign task utility | Published v1.0; synthetic simulation with 36 fixtures and three deterministic policies; no empirical LLM or production evidence | [Study 003](case-study-003-prompt-injection/README.md) |
 | **004** | **LLM Reliability Under Meaning-Preserving Prompt Perturbations** | Prompt robustness, repeated-run reliability, structured output | Controlled local-model experiments on Qwen3-4B and Mistral. Commercial cohort not run. | [Study 004](case-study-004-prompt-perturbations/README.md) |
+| **005** | **Shadow AI Identification: Discover, Explain, Validate & Govern** | Shadow AI Identification, Shadow AI Detection, Enterprise AI Governance, AI Security  | Executed synthetic-data experiments, Reproducible research | [Open Case Study 005](Case_Study_005_Shadow_AI_detection/README.md) |
 
 **Future studies:** New research will be listed here **only when published**. Planned work and proposed experiments should be tracked through [Issues](https://github.com/DrPinnacle/openvals-case-studies/issues) rather than represented as completed findings.
 
