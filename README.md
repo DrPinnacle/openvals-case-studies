@@ -71,6 +71,13 @@ Measures whether Qwen3-4B and Mistral select the same correct answer when questi
 
 [Open Case Study 004](case-study-004-prompt-perturbations/README.md)
 
+### Case Study 005 · Shadow AI Identification: Discover, Explain, Validate & Govern
+Before AI can be evaluated, validated, assured, governed or trusted, it must first be discovered.
+
+Shadow AI Identification, Shadow AI Detection, Enterprise AI Governance, AI Security, AI Asset Discovery, AI Ontology, Explainable AI, AI Observability, AI Risk Management, AI Assurance, OpenVals, Reproducible AI Research.
+
+[Open Case Study 005](Case_Study_005_Shadow_AI_detection/README.md)
+
 ## Getting Started
 
 Clone the research repository:
